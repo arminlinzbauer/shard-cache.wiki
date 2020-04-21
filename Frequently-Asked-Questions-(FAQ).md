@@ -17,6 +17,9 @@ Probably not. Maybe a simple fallback, but this is neither what the framework wo
 ## Can I purge/rebuild the cache
 Yes.
 
+## What's with the name?
+Boh. (If you don't know what this means, you haven't watched Spider-Man: Far from Home.)
+
 ## How much does it cost?
 Not a thing. Just attribute any usage of the library publicly within your application of fork.
 
