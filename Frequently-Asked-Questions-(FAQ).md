@@ -31,4 +31,4 @@ Not at the moment, but the code should be easy enough to understand. If you're h
 I plan on including documentation, but I am currently short on time. Sorry.
 
 ## How do I use the library?
-Install composer into your project and run `composer require linzbauer/shard-cache`. Make sure to include the `./vendor/autoload.php` file before any use of the library. All classes and interfaces are namespaced unter `Linzbauer\ShardCache`. Source code can be accessed on GitHub if you need to see what classes, interfaces, methods, etc. are available.
+Install composer into your project and run `composer require linzbauer/shard-cache`. Make sure to include the `./vendor/autoload.php` file before any use of the library. All classes and interfaces are namespaced unter `Linzbauer\ShardCache`. Source code can be accessed on GitHub if you need to see what classes, interfaces, methods, etc. are available. Also, check out the library on packagist for mor information on how to use it in your project: https://packagist.org/packages/linzbauer/shard-cache
